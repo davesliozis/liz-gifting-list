@@ -73,5 +73,18 @@
     "url": "https://www.amazon.com/dp/B09CTSV3JM?th=1",
     "image": "https://m.media-amazon.com/images/I/91BztCUnCqL._AC_SX679_.jpg",
     "checked": "2026-11-23"
+  },
+  {
+    "id": "mecha-mendez-irupe",
+    "title": "Irupe Medium \u2014 Black Hypnotic",
+    "brand": "Mecha Mendez",
+    "category": "Bags & Accessories",
+    "price": "$465",
+    "status": "Confirm current availability",
+    "detail": "Medium \u00b7 Black \u00b7 Braided + leather handles",
+    "description": "A leather crossbody bag with two interchangeable handles, a detachable crossbody strap, and cotton lining.",
+    "url": "https://www.mechamendez.com/products/irupe-medium-black-hypnotic",
+    "image": "https://www.mechamendez.com/cdn/shop/files/PORTADA-IRUPE-MEDIUM-BLACK-HYP-SEP26_07aeb355-d702-4a2a-8955-801b0c8a4a34.png?v=1790489842&width=1500",
+    "checked": "2026-12-03"
   }
 ]
