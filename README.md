@@ -1,9 +1,9 @@
-# Gift Ideas for Her
+# Liz Gifting List
 
-An evergreen gift collection for birthdays, anniversaries, holidays, and just-because surprises.
+An evergreen collection for Liz.
 
-Visit https://davesliozis.github.io/wife-gifting-list/
+Visit https://davesliozis.github.io/liz-gifting-list/
 
-Visitors can add product links, vote, and mark gifts purchased or gifted. Unlock the private section to move existing gifts into surprises. Purchased and gifted items stay saved in their own collapsed section.
+Visitors can paste a product link to add an idea, vote with thumbs up/down, and mark items purchased or gifted. Unlock the private section to manage surprises. Completed items remain saved in a collapsed section.
 
-The catalog is served from shared online storage. The old items.json snapshot is intentionally unused so moved private gifts do not remain in the current public data file.
+The collection is served from shared online storage; items.json is intentionally empty. Private records are not embedded in this page.
